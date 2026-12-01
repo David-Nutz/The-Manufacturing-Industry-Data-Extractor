@@ -75,7 +75,7 @@ Dashboard Construction: Data Studio, based on BigQuery queries.
 
 Presentation: Google Slides
 
-Machine learning: ChatGPT
+Machine learning: Claude Code
 
 ## Data overview
 
